@@ -7,22 +7,24 @@
       "email": "sales@indiesemic.com",
       "platforms": [
         {
-          "name": "Indiesemic",
+          "name": "Indiesemic nRF52 Boards",
           "architecture": "nrf52",
           "version": "1.0.0",
-          "category": "MyVendor Boards",
-          "url": "https://indiesemic.github.io/ISC-Arduino-BSP/EVK-ISC-nRF52832-A.tar.gz",
-          "archiveFileName": "EVK-ISC-nRF52832-A.tar.gz",
-          "checksum": "SHA-256:8b6e72d6d998b64e2e4569f5cad555f20e29e2108aaa00e20da445c4a59a31cb",
-          "size": 113223259,
+          "category": "Contributed",
+          "url": "https://github.com/indiesemic/Adafruit_nRF52_Arduino/releases/download/indiesemic-1.0.0/indiesemic-nrf52-1.0.0.tar.gz",
+          "archiveFileName": "indiesemic-nrf52-1.0.0.tar.gz",
+          "checksum": "SHA-256:dc53aa1e079688dd942b023efcfbfd1a76ed938a1c385dd64641759a160f9293",
+          "size": "17238307",
           "boards": [
-            { "name": "Indiesemic" }
+            {
+              "name": "EVK-ISC-nRF52832-A"
+            }
           ],
           "toolsDependencies": [
             {
               "packager": "Indiesemic",
               "name": "arm-none-eabi-gcc",
-              "version": "9.2019q4"
+              "version": "9-2019q4"
             },
             {
               "packager": "Indiesemic",
