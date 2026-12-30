@@ -37,6 +37,38 @@
               "version": "9.4.0"
             }
           ]
+        },
+        {
+          "name": "Indiesemic nRF52 Boards",
+          "architecture": "nrf52",
+          "version": "1.0.1",
+          "category": "Contributed",
+          "url": "https://github.com/indiesemic/Adafruit_nRF52_Arduino/releases/download/indiesemic-1.0.1/indiesemic-nrf52-1.0.1.tar.gz",
+          "archiveFileName": "indiesemic-nrf52-1.0.1.tar.gz",
+          "checksum": "SHA-256:785583564af63587b32ccaa4d98a5b69484b290bc35a93cc4538f7f8cd3df89b",
+          "size": "17650946",
+          "boards": [
+            {
+              "name": "EVK-ISC-nRF52832-A"
+            }
+          ],
+          "toolsDependencies": [
+            {
+              "packager": "Indiesemic",
+              "name": "arm-none-eabi-gcc",
+              "version": "9-2019q4"
+            },
+            {
+              "packager": "Indiesemic",
+              "name": "CMSIS",
+              "version": "5.7.0"
+            },
+            {
+              "packager": "Indiesemic",
+              "name": "nrfjprog",
+              "version": "9.4.0"
+            }
+          ]
         }
       ],
       "tools": [
